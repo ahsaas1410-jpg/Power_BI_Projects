@@ -1,0 +1,22 @@
+First we have to find the Attrition Rate
+Attrition Rate= sum(HR_Analytics[AttritionCount])/Sum(HR_Analytics[EmployeeCount])
+
+Attritrion= total attrition/total employee
+
+key calculations
+Attrition by Education
+Attrition by Salary
+Attrition by Age
+Attrition by Year
+Attrition by job role
+Attrition by Gender
+
+Here's the extracted text from the image:
+
+**Project Learnings**
+
+- Identified key factors to reduce attrition
+- Improved the hiring process
+- Improved employee experience
+- Made workforce more productive
+- Gained employee trust
